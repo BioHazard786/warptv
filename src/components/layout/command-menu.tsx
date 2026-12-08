@@ -1,4 +1,4 @@
-import { IconBroadcast, IconHeart, IconHistory, IconHome, IconSettings } from '@tabler/icons-react'
+import { IconBroadcast, IconHeart, IconHistory, IconHome, IconInfoCircle, IconSettings } from '@tabler/icons-react'
 import { useDebouncedValue } from '@tanstack/react-pacer'
 import { useHotkey } from '@tanstack/react-hotkeys'
 import { keepPreviousData, useQuery } from '@tanstack/react-query'
@@ -26,6 +26,7 @@ const pages = [
   { to: '/favorites', label: 'Favorites', icon: IconHeart },
   { to: '/history', label: 'History', icon: IconHistory },
   { to: '/settings', label: 'Settings', icon: IconSettings },
+  { to: '/about', label: 'About', icon: IconInfoCircle },
 ] as const
 
 export function CommandMenu() {

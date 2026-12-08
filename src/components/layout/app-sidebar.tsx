@@ -20,6 +20,7 @@ import {
   IconHeart,
   IconHistory,
   IconHome,
+  IconInfoCircle,
   IconLanguage,
   IconPuzzle,
   IconRefresh,
@@ -43,6 +44,7 @@ const library = [
   { to: "/history", label: "Watched", icon: IconHistory },
   { to: "/addon", label: "Stremio", icon: IconPuzzle },
   { to: "/settings", label: "Settings", icon: IconSettings },
+  { to: "/about", label: "About", icon: IconInfoCircle },
 ] as const;
 
 function formatAge(timestamp: number | null) {
